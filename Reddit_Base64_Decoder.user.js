@@ -1,12 +1,15 @@
 // ==UserScript==
 // @name         Reddit Base64 Decoder
 // @namespace    https://greasyfork.org/users/1631012-ionut-baciu
-// @version      1.0.0
+// @version      1.0.1
 // @description  Automatically base64 decode links in reddit posts and comments (old and new reddit). No dependencies.
 // @author       ionut-baciu
 // @homepageURL  https://github.com/ibaciu6/userscripts
 // @supportURL   https://github.com/ibaciu6/userscripts/issues
 // @match        https://*.reddit.com/*
+// @icon         https://www.reddit.com/favicon.ico
+// @downloadURL  https://raw.githubusercontent.com/ibaciu6/userscripts/main/Reddit_Base64_Decoder.user.js
+// @updateURL    https://raw.githubusercontent.com/ibaciu6/userscripts/main/Reddit_Base64_Decoder.user.js
 // @grant        none
 // @run-at       document-end
 // @license      MIT

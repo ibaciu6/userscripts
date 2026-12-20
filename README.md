@@ -68,6 +68,8 @@ Makes Disney+ subtitles always render **large and yellow** so they're easy to re
 
 **File:** [disneyplus-yellow-large-subtitles.user.js](disneyplus-yellow-large-subtitles.user.js)
 
+**Install:** <https://github.com/ibaciu6/userscripts/raw/main/disneyplus-yellow-large-subtitles.user.js>
+
 ---
 
 ### 3. Disney+ Auto Fullscreen (Enhanced)
@@ -96,6 +98,8 @@ Automatically enters fullscreen on Disney+ when you click **Play/Continue** and 
 
 **File:** [disneyplus-auto-fullscreen.user.js](disneyplus-auto-fullscreen.user.js)
 
+**Install:** <https://github.com/ibaciu6/userscripts/raw/main/disneyplus-auto-fullscreen.user.js>
+
 ---
 
 ### 4. Reddit Base64 Decoder
@@ -116,6 +120,10 @@ Automatically decodes base64-encoded links posted as plain text in Reddit posts 
 **File:** [Reddit_Base64_Decoder.user.js](Reddit_Base64_Decoder.user.js)
 
 ---
+
+## Development
+
+Run `node scripts/check.mjs` to syntax-check every script and validate its metadata block (name, version, https matches, update/download URLs, icon, license).
 
 ## License
 

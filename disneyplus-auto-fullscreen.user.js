@@ -1,12 +1,15 @@
 // ==UserScript==
 // @name         Disney+ Auto Fullscreen (Enhanced)
 // @namespace    https://greasyfork.org/users/1631012-ionut-baciu
-// @version      1.7.0
+// @version      1.7.1
 // @description  Automatically enters fullscreen when playback starts on Disney+ and stays on through binge-watching. Survives episode transitions, hides the mouse cursor in fullscreen, and offers a click-to-enter-fullscreen overlay when autoplay is blocked.
 // @author       ionut-baciu
 // @homepageURL  https://github.com/ibaciu6/userscripts
 // @supportURL   https://github.com/ibaciu6/userscripts/issues
-// @match        *://*.disneyplus.com/*
+// @match        https://*.disneyplus.com/*
+// @icon         https://www.disneyplus.com/favicon.ico
+// @downloadURL  https://raw.githubusercontent.com/ibaciu6/userscripts/main/disneyplus-auto-fullscreen.user.js
+// @updateURL    https://raw.githubusercontent.com/ibaciu6/userscripts/main/disneyplus-auto-fullscreen.user.js
 // @grant        none
 // @run-at       document-idle
 // @license      MIT
