@@ -1,12 +1,15 @@
 // ==UserScript==
 // @name         Disney+ Subtitle Styler: Large & Yellow
 // @namespace    https://greasyfork.org/users/1631012-ionut-baciu
-// @version      1.12.0
+// @version      1.12.1
 // @description  Makes Disney+ subtitles always render large and yellow. Shadow-DOM aware, with Inter font support and fully customizable size, color, and font.
 // @author       ionut-baciu
 // @homepageURL  https://github.com/ibaciu6/userscripts
 // @supportURL   https://github.com/ibaciu6/userscripts/issues
-// @match        *://*.disneyplus.com/*
+// @match        https://*.disneyplus.com/*
+// @icon         https://www.disneyplus.com/favicon.ico
+// @downloadURL  https://raw.githubusercontent.com/ibaciu6/userscripts/main/disneyplus-yellow-large-subtitles.user.js
+// @updateURL    https://raw.githubusercontent.com/ibaciu6/userscripts/main/disneyplus-yellow-large-subtitles.user.js
 // @grant        none
 // @run-at       document-start
 // @license      MIT

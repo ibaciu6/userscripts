@@ -1,13 +1,16 @@
 // ==UserScript==
 // @name         Binge Watching (Netflix & Disney+)
 // @namespace    https://greasyfork.org/users/1631012-ionut-baciu
-// @version      1.2.0
+// @version      1.2.1
 // @description  Automatically skips intros, recaps, and credits and clicks next episodes so you can binge on Netflix and Disney+. No dependencies, shadow-DOM aware.
 // @author       ionut-baciu
 // @homepageURL  https://github.com/ibaciu6/userscripts
 // @supportURL   https://github.com/ibaciu6/userscripts/issues
-// @match        *://*.netflix.com/*
-// @match        *://*.disneyplus.com/*
+// @match        https://*.netflix.com/*
+// @match        https://*.disneyplus.com/*
+// @icon         https://www.netflix.com/favicon.ico
+// @downloadURL  https://raw.githubusercontent.com/ibaciu6/userscripts/main/binge-watching-netflix-disney-plus.user.js
+// @updateURL    https://raw.githubusercontent.com/ibaciu6/userscripts/main/binge-watching-netflix-disney-plus.user.js
 // @grant        none
 // @run-at       document-start
 // @license      MIT
